@@ -1,0 +1,8 @@
+<Database>
+  <Device>
+    <ChipInfo Vendor="CSM" Name="CSM32RV20" Core="JLINK_CORE_RISC_V" WorkRAMAddr="0x20020000" WorkRAMSize="0x00001000" JLinkScriptFile="CSM32RV20.JLinkScript" />
+    <FlashBankInfo Name="Internal Flash" BaseAddr="0x20000000" AlwaysPresent="1">
+      <LoaderInfo Name="Default" MaxSize="0x0000A000" Loader="CSM32RV20.FLM" LoaderType="FLASH_ALGO_TYPE_OPEN" />
+    </FlashBankInfo>
+  </Device>
+</Database>
